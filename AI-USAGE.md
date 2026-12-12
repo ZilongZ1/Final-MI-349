@@ -1,19 +1,18 @@
-# AI use disclosure — review before publishing
+AI Use Disclosure
 
-AI tools were used during the development of this portfolio as support for brainstorming, reviewing wording, suggesting code changes, and checking the site structure. The original responsive portfolio lab notes also document CSS suggestions from Claude. ChatGPT was used to help organize portfolio content and revise HTML, CSS, JavaScript, and documentation.
+I used AI tools to help me with this portfolio. I mainly used them for brainstorming ideas, improving my writing, checking my code, and making changes to the website. I also used Claude for some CSS suggestions during the original responsive portfolio lab. ChatGPT helped me organize the content and make changes to my HTML, CSS, JavaScript, and README.
 
-The project owner should review every line, test the code, and confirm that the descriptions match the work actually completed. AI-generated wording or code should not be presented as independent work without disclosure where required by the course.
+I reviewed the suggestions and made changes based on my project. I understand that I still need to check the code and make sure everything works correctly. I also want to make sure that the information in my portfolio accurately represents my own work.
 
-## Content that still needs the student's confirmation
-- Confirm the exact personal contribution to the Smart Modular Chair and SpartanFit prototypes.
-- Confirm the responsibilities listed for the RHS DSS Service Desk role.
-- Working Figma links were added for Smart Modular Chair and SpartanFit, and the ANDES FITNESS live site link was retained. Add original screenshots from your own project work.
-- Confirm that the ANDES FITNESS live site and repository links are still active.
-- Add citations for any third-party images, fonts, icons, or factual claims added later.
+Things I Still Need to Check
 
-This file is a disclosure draft. Edit it so it accurately reflects all AI tools and uses before submitting.
+- Make sure the descriptions of my work on the Smart Modular Chair and SpartanFit projects are accurate.
+- Review the responsibilities I listed for my RHS DSS Service Desk experience.
+- Add screenshots from my own projects.
+- Check that the Figma links for Smart Modular Chair and SpartanFit still work.
+- Make sure the ANDES FITNESS website and GitHub links are working.
+- Add sources for any outside images, fonts, icons, or other materials I use.
 
+Additional Note
 
-## Additional content update
-
-The service desk experience page was drafted from the work notes supplied by the student. The notes contained internal procedures and sensitive operational details, so the public portfolio intentionally summarizes the work at a high level and excludes passwords, private records, internal network paths, private URLs, and restricted instructions. The student must review the wording and confirm that it accurately represents their own responsibilities before publishing.
+The Service Desk experience page is based on the work notes I provided. Since some of those notes include internal work information, I kept the portfolio description general and did not include private information, passwords, internal links, or detailed company procedures. I will review the page to make sure it accurately describes the work I actually did.
