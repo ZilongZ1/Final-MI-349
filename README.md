@@ -71,6 +71,7 @@ The original index.html source file was checked using the W3C HTML Validator. Th
 When validating the published Netlify website, the validator reported a "Stray start tag script" error after the closing </html> tag. The reported script was located at /.netlify/scripts/hud and appears to be automatically injected by Netlify rather than included in my original HTML source.
 
 I checked the original source file and confirmed that this additional script was not present. I have documented this validation result separately from errors in my own HTML code.
+<img width="1800" height="704" alt="050485860ddb76ba8cf54632f054c02f" src="https://github.com/user-attachments/assets/e21499b0-2540-407d-8756-9893ba9edcd6" />
 
 AI Use
 
