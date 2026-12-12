@@ -64,6 +64,14 @@ Image Credits
 
 Images used on this website are either my own or credited to their original sources. Please check the project files for image details.
 
+HTML Validation Note
+
+The original index.html source file was checked using the W3C HTML Validator. The document structure and closing HTML tags were correct.
+
+When validating the published Netlify website, the validator reported a "Stray start tag script" error after the closing </html> tag. The reported script was located at /.netlify/scripts/hud and appears to be automatically injected by Netlify rather than included in my original HTML source.
+
+I checked the original source file and confirmed that this additional script was not present. I have documented this validation result separately from errors in my own HTML code.
+
 AI Use
 
 I used AI tools, including Claude, to get suggestions for some CSS changes. For example, I used suggestions for the responsive project grid and layout. I reviewed and modified the code myself.
