@@ -1,1 +1,328 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Smart Modular Chair Interface — a project by Zilong Zhuang, Michigan State University Information Science student."><title>Smart Modular Chair Interface | Zilong Zhuang</title><link rel="stylesheet" href="style.css"><script src="utilities.js" defer></script></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header class="site-header"><div class="header-inner"><a class="wordmark" href="index.html" aria-label="Zilong Zhuang home">ZZ<span>.</span></a><button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button><nav class="primary-nav" id="primary-navigation" aria-label="Main navigation"><ul><li><a href="index.html#about">About</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#coursework">Coursework</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button></div></header><main id="main-content" class="page-main"><div class="section-wrap"><div class="page-hero"><a class="back-link" href="index.html#projects">← Back to all projects</a><p class="eyebrow">MI 420 · Interactive Prototyping</p><h1>Smart Modular Chair Interface</h1><p class="page-lede">Our group explored a modular chair and desk concept that could adapt to different students and activities. My main focus was the touchscreen interface: how a student would move through the options, adjust settings, and save preferences.</p><div class="meta-row"><span>Group concept · Figma prototype</span><span>Zilong Zhuang</span></div></div><section class="case-section"><h2>Problem and direction</h2><p>The concept started from a simple question: how could a shared study space make it easier for different students to set up a comfortable place to work? The team considered a chair, a desk, and a touchscreen as parts of one experience rather than separate features.</p><p>I focused on the screen flow and the steps a student would take when approaching the chair.</p></section><section class="case-section"><h2>My contribution</h2><ul><li>Planned the touchscreen flow and the main control areas.</li><li>Explored an MSU student ID scan as a way to load a user's saved preferences.</li><li>Designed concept options for Study, Relax, and Custom settings.</li><li>Considered how users could adjust seat and backrest settings and save a configuration.</li><li>Thought about how the screen could work alongside the chair and standing desk features.</li></ul></section><section class="case-section"><h2>Interaction flow</h2><p>The diagram below summarizes the proposed interaction sequence. It is a process figure created for this portfolio, not a screenshot of the Figma file or a test of working chair hardware.</p><figure class="figure-panel"><img src="assets/figures/smart-chair-flow.svg" alt="Five-step concept flow: arrive at the chair, identify with an ID scan concept, choose a saved mode, adjust chair and desk, and save preferences."><figcaption>Figure 1. Proposed touchscreen interaction flow.</figcaption></figure></section><section class="case-section"><h2>What I would improve next</h2><p>In our design feedback, the control panel's reach and screen angle were concerns. I would make the panel easier to reach, allow the screen angle to move, and reduce the number of screens needed to reach common settings. These changes would make the interface easier to use without requiring users to navigate through too many pages.</p><div class="callout"><strong>Prototype limitation:</strong> ID scanning, saved profiles, and chair adjustments were represented as concept interactions. The prototype was not connected to a live database or physical chair hardware.</div></section><section class="case-section"><h2>What I learned</h2><p>This project helped me think beyond the screen itself. A digital interface can be clear, but it still needs to fit the physical situation around it. Reach, viewing angle, clothing, footwear, and the user's immediate goal can all affect whether a control is practical.</p><p>It also gave me experience turning a group concept into a sequence of interface decisions and considering feedback as part of the design process.</p></section><section class="case-section"><h2>View the prototype</h2><p>The interactive concept is available through the Figma site below. It is a prototype for demonstrating the proposed user flow, not a connected chair system.</p><p><a class="button button-primary" href="https://query-early-16681796.figma.site/" target="_blank" rel="noopener noreferrer">Open Smart Chair prototype ↗</a></p><p class="small-note">For the final class submission, add 2–4 original screenshots from the prototype so the case study can be reviewed without leaving this page.</p></section><nav class="page-nav" aria-label="Project navigation"><a href="index.html#projects">← All projects</a><a href="index.html#contact">Contact →</a></nav></div></main><footer class="site-footer"><div><p>© <span id="current-year">2026</span> Zilong Zhuang</p><p>Built with HTML, CSS, and JavaScript.</p></div><a href="#main-content">Back to top ↑</a></footer></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Smart Modular Chair Interface — an interactive prototyping project by Zilong Zhuang at Michigan State University.">
+  <title>Smart Modular Chair Interface | Zilong Zhuang</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="utilities.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Zilong Zhuang home">
+        ZZ<span>.</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        type="button" aria-expanded="false"
+        aria-controls="primary-navigation">
+        Menu
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#coursework">Coursework</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle"
+        type="button" aria-pressed="false">
+        Dark mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="section-wrap">
+
+      <!-- Project Introduction -->
+      <section class="page-hero">
+        <a class="back-link" href="index.html#projects">
+          ← Back to all projects
+        </a>
+
+        <p class="eyebrow">MI 420 · Interactive Prototyping</p>
+
+        <h1>Smart Modular Chair Interface</h1>
+
+        <p class="page-lede">
+          A group concept exploring how a modular chair, desk, and
+          touchscreen interface could work together to support different
+          student needs. My main contribution focused on the touchscreen
+          experience, including navigation, seating options, and saved
+          preferences.
+        </p>
+
+        <div class="meta-row">
+          <span>Group project</span>
+          <span>Figma prototype</span>
+          <span>Interface design</span>
+        </div>
+      </section>
+
+      <!-- Project Overview -->
+      <section class="case-section">
+        <h2>Project Overview</h2>
+
+        <p>
+          Students use campus study spaces for different activities,
+          including studying, reading, working on a laptop, and taking
+          breaks. Our group explored a modular seating system that could
+          adapt to these different activities instead of providing only
+          one fixed seating arrangement.
+        </p>
+
+        <p>
+          The concept brought together a chair, an adjustable desk, and
+          a touchscreen control interface. The screen was intended to
+          give students a straightforward way to select settings and
+          personalize their seating experience.
+        </p>
+
+        <div class="callout">
+          <strong>Project focus:</strong>
+          Designing a clear touchscreen interaction flow for a physical
+          seating system.
+        </div>
+      </section>
+
+      <!-- Problem and Goals -->
+      <section class="case-section">
+        <h2>Problem and Design Goals</h2>
+
+        <p>
+          One challenge with shared study spaces is that different
+          students may have different preferences for seating,
+          desk position, and working posture. Adjusting these features
+          should not require users to learn a complicated control system.
+        </p>
+
+        <p>Our design direction focused on three goals:</p>
+
+        <ul>
+          <li>
+            <strong>Personalization:</strong>
+            Allow students to choose settings that fit their preferences.
+          </li>
+          <li>
+            <strong>Simple interaction:</strong>
+            Make common seating controls easy to find and understand.
+          </li>
+          <li>
+            <strong>Connected experience:</strong>
+            Consider how the touchscreen, chair, and desk could work
+            together as one system.
+          </li>
+        </ul>
+      </section>
+
+      <!-- My Role -->
+      <section class="case-section">
+        <h2>My Role and Contributions</h2>
+
+        <p>
+          This was a group concept project. My main responsibility was
+          developing the touchscreen interface and thinking through
+          how a student would interact with the system.
+        </p>
+
+        <ul>
+          <li>Planned the main touchscreen navigation and control areas.</li>
+          <li>
+            Explored an MSU student ID scan concept for identifying
+            users and accessing saved preferences.
+          </li>
+          <li>
+            Developed the idea of Study, Relax, and Custom seating modes.
+          </li>
+          <li>
+            Considered how users could adjust seat and backrest settings.
+          </li>
+          <li>
+            Explored a way for students to save and reuse their preferred
+            configurations.
+          </li>
+          <li>
+            Considered how the screen could support the chair and
+            standing desk features.
+          </li>
+        </ul>
+      </section>
+
+      <!-- Design Process -->
+      <section class="case-section">
+        <h2>Design Process</h2>
+
+        <h3>1. Planning the User Flow</h3>
+        <p>
+          I started by thinking about what a student would need to do
+          when approaching the chair. Rather than placing every setting
+          on one screen, I organized the proposed experience into a
+          sequence of steps: identify the user, choose a seating mode,
+          adjust settings, and save preferences.
+        </p>
+
+        <h3>2. Exploring Seating Modes</h3>
+        <p>
+          I explored three possible options: Study, Relax, and Custom.
+          These modes were intended to give students a quick starting
+          point while still allowing them to make their own adjustments.
+        </p>
+
+        <h3>3. Considering Personalization</h3>
+        <p>
+          The saved-preference concept was designed to make repeated
+          visits easier. A student could potentially load a previous
+          configuration rather than adjusting the chair and desk
+          from the beginning each time.
+        </p>
+
+        <h3>4. Connecting the Screen to the Physical Product</h3>
+        <p>
+          I also considered how the touchscreen would fit into the
+          physical chair and desk. The position, viewing angle, and
+          reach of the screen are important because users interact
+          with the interface while sitting or standing.
+        </p>
+      </section>
+
+      <!-- Interaction Flow -->
+      <section class="case-section">
+        <h2>Touchscreen Interaction Flow</h2>
+
+        <p>
+          The following diagram summarizes the proposed interaction
+          sequence. It shows how a student could move from approaching
+          the chair to selecting a mode, adjusting settings, and saving
+          a preferred configuration.
+        </p>
+
+        <figure class="figure-panel">
+          <img
+            src="assets/figures/smart-chair-flow.svg"
+            alt="Proposed five-step touchscreen flow: approach the chair, identify with an ID scan concept, choose a seating mode, adjust chair and desk settings, and save preferences."
+            loading="lazy"
+          >
+          <figcaption>
+            Figure 1. Proposed touchscreen interaction flow.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Design Decisions -->
+      <section class="case-section">
+        <h2>Design Decisions and Feedback</h2>
+
+        <p>
+          An important part of this project was thinking about the
+          relationship between the digital interface and the physical
+          seating environment.
+        </p>
+
+        <p>
+          During our design discussions and feedback, the control
+          panel's reach and screen angle became important considerations.
+          A screen may look organized in a prototype, but it also needs
+          to be comfortable to reach and view when attached to a chair.
+        </p>
+
+        <p>
+          Based on these considerations, I identified several possible
+          improvements:
+        </p>
+
+        <ul>
+          <li>Make the control panel easier to reach.</li>
+          <li>Allow the screen angle to be adjusted.</li>
+          <li>Reduce the number of screens needed for common settings.</li>
+          <li>Keep the most frequently used controls easy to find.</li>
+        </ul>
+      </section>
+
+      <!-- Reflection -->
+      <section class="case-section">
+        <h2>What I Learned</h2>
+
+        <p>
+          This project helped me understand that interface design is
+          not only about arranging buttons and screens. When an interface
+          is connected to a physical product, factors such as reach,
+          viewing angle, posture, and the user's surroundings also
+          influence the experience.
+        </p>
+
+        <p>
+          I also gained experience turning a group concept into a
+          structured interaction flow. Thinking through each step
+          helped me consider how users would move through the interface
+          instead of focusing only on individual screens.
+        </p>
+
+        <p>
+          If I continued this project, I would test the screen placement
+          and navigation with users and use their feedback to simplify
+          the most common interactions.
+        </p>
+      </section>
+
+      <!-- Prototype -->
+      <section class="case-section">
+        <h2>Final Prototype</h2>
+
+        <p>
+          The Figma prototype demonstrates the proposed touchscreen
+          experience and interaction flow. It represents a design
+          concept rather than a fully functioning chair system.
+        </p>
+
+        <p>
+          <a class="button button-primary"
+            href="https://query-early-16681796.figma.site/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Open Smart Chair Prototype ↗
+          </a>
+        </p>
+
+        <div class="callout">
+          <strong>Prototype limitation:</strong>
+          ID scanning, saved profiles, and chair adjustments were
+          represented as concept interactions. The prototype was not
+          connected to a live database or physical chair hardware.
+        </div>
+
+        <p class="small-note">
+          Add 2–4 original screenshots from your Figma prototype here
+          to show the actual interface screens and strengthen the
+          project documentation.
+        </p>
+      </section>
+
+      <!-- Project Navigation -->
+      <nav class="page-nav" aria-label="Project navigation">
+        <a href="index.html#projects">← All projects</a>
+        <a href="index.html#contact">Contact →</a>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p>© <span id="current-year">2026</span> Zilong Zhuang</p>
+      <p>Built with HTML, CSS, and JavaScript.</p>
+    </div>
+    <a href="#main-content">Back to top ↑</a>
+  </footer>
+</body>
+</html>
