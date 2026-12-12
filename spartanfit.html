@@ -1,1 +1,332 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="SpartanFit Wellness App — a project by Zilong Zhuang, Michigan State University Information Science student."><title>SpartanFit Wellness App | Zilong Zhuang</title><link rel="stylesheet" href="style.css"><script src="utilities.js" defer></script></head><body><a class="skip-link" href="#main-content">Skip to main content</a><header class="site-header"><div class="header-inner"><a class="wordmark" href="index.html" aria-label="Zilong Zhuang home">ZZ<span>.</span></a><button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">Menu</button><nav class="primary-nav" id="primary-navigation" aria-label="Main navigation"><ul><li><a href="index.html#about">About</a></li><li><a href="index.html#projects">Projects</a></li><li><a href="index.html#coursework">Coursework</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="index.html#contact">Contact</a></li></ul></nav><button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">Dark mode</button></div></header><main id="main-content" class="page-main"><div class="section-wrap"><div class="page-hero"><a class="back-link" href="index.html#projects">← Back to all projects</a><p class="eyebrow">App concept · Figma</p><h1>SpartanFit Wellness App</h1><p class="page-lede">SpartanFit is a wellness app concept that brings fitness, food, profile information, and rewards into one mobile experience. The prototype explores how a user could move between these areas.</p><div class="meta-row"><span>Mobile interface concept · Prototype</span><span>Zilong Zhuang</span></div></div><section class="case-section"><h2>Concept</h2><p>The idea was to bring several everyday wellness activities into one place. Instead of separating workout information, food planning, and a personal profile into unrelated tools, the concept gives them a shared navigation structure.</p></section><section class="case-section"><h2>Main areas</h2><ul><li><strong>Home:</strong> a starting point for the app's wellness information.</li><li><strong>Fitness:</strong> workout-related content and activity.</li><li><strong>Food:</strong> meal and nutrition information.</li><li><strong>Me:</strong> a personal profile area.</li><li><strong>Rewards:</strong> a proposed points feature, including an example of earning 50 points after completing a workout.</li></ul><figure class="figure-panel"><img src="assets/figures/spartanfit-navigation.svg" alt="SpartanFit concept navigation: Home connects to Fitness, Food, and Me/Profile. The caption notes a proposed 50-point workout reward example."><figcaption>Figure 1. Concept navigation map for the app.</figcaption></figure></section><section class="case-section"><h2>Design focus</h2><p>I considered how the main features could be grouped so users could understand where to go. The reward idea was intended to give users a simple reason to return to the app, while the main navigation kept fitness, food, and profile information separate.</p></section><section class="case-section"><h2>What I learned</h2><p>This concept gave me practice organizing mobile screens and thinking about how people move between different parts of an application. It also made me consider how adding features can make an app more useful but can also make navigation harder if the structure is not clear.</p><div class="callout"><strong>Prototype limitation:</strong> SpartanFit is a concept prototype. The reward points and wellness features are proposed interactions, not a live fitness tracking or nutrition service.</div></section><section class="case-section"><h2>View the prototype</h2><p>The Figma site shows the app concept and its proposed navigation between wellness features.</p><p><a class="button button-primary" href="https://chop-baton-14939087.figma.site" target="_blank" rel="noopener noreferrer">Open SpartanFit prototype ↗</a></p><p class="small-note">For the final class submission, add original screenshots of the Home, Fitness, Food, and Me screens to show the interface directly on this page.</p></section><nav class="page-nav" aria-label="Project navigation"><a href="index.html#projects">← All projects</a><a href="index.html#contact">Contact →</a></nav></div></main><footer class="site-footer"><div><p>© <span id="current-year">2026</span> Zilong Zhuang</p><p>Built with HTML, CSS, and JavaScript.</p></div><a href="#main-content">Back to top ↑</a></footer></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SpartanFit Wellness App — a mobile wellness app concept and Figma prototype by Zilong Zhuang.">
+  <title>SpartanFit Wellness App | Zilong Zhuang</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="utilities.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html" aria-label="Zilong Zhuang home">
+        ZZ<span>.</span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle"
+        type="button" aria-expanded="false"
+        aria-controls="primary-navigation">
+        Menu
+      </button>
+
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#coursework">Coursework</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="theme-toggle" id="theme-toggle"
+        type="button" aria-pressed="false">
+        Dark mode
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main">
+    <div class="section-wrap">
+
+      <!-- Project Introduction -->
+      <section class="page-hero">
+        <a class="back-link" href="index.html#projects">
+          ← Back to all projects
+        </a>
+
+        <p class="eyebrow">App Concept · Figma</p>
+
+        <h1>SpartanFit Wellness App</h1>
+
+        <p class="page-lede">
+          SpartanFit is a mobile wellness app concept designed to bring
+          fitness, food, personal progress, and rewards into one place.
+          The prototype explores how students could move between these
+          features through a shared mobile experience.
+        </p>
+
+        <div class="meta-row">
+          <span>Mobile UI concept</span>
+          <span>Figma prototype</span>
+          <span>Wellness experience</span>
+        </div>
+      </section>
+
+      <!-- Overview -->
+      <section class="case-section">
+        <h2>Project Overview</h2>
+
+        <p>
+          Staying active and making food choices are both part of
+          maintaining a healthy routine. However, workout information,
+          meal planning, and personal progress can be spread across
+          different apps and services.
+        </p>
+
+        <p>
+          SpartanFit explores a more connected approach by bringing
+          these everyday wellness activities into one mobile application.
+          The concept combines fitness features, food and nutrition
+          information, a personal profile, and a rewards system.
+        </p>
+
+        <div class="callout">
+          <strong>Project focus:</strong>
+          Organizing multiple wellness features into a mobile interface
+          that is easy to navigate and understand.
+        </div>
+      </section>
+
+      <!-- Goals -->
+      <section class="case-section">
+        <h2>Problem and Design Goals</h2>
+
+        <p>
+          The main design challenge was deciding how to organize several
+          related features without making the application feel crowded
+          or difficult to navigate.
+        </p>
+
+        <p>The concept focused on three goals:</p>
+
+        <ul>
+          <li>
+            <strong>Centralized experience:</strong>
+            Bring fitness, food, and personal information together.
+          </li>
+          <li>
+            <strong>Clear navigation:</strong>
+            Make the main areas easy to find and move between.
+          </li>
+          <li>
+            <strong>User motivation:</strong>
+            Explore how progress and rewards could encourage users
+            to stay engaged with their wellness routines.
+          </li>
+        </ul>
+      </section>
+
+      <!-- App Structure -->
+      <section class="case-section">
+        <h2>App Structure and Navigation</h2>
+
+        <p>
+          I organized the concept around four main navigation areas:
+          Home, Fitness, Food, and Me. Each area has a different purpose,
+          while together they form one wellness experience.
+        </p>
+
+        <ul>
+          <li>
+            <strong>Home:</strong>
+            A starting point for daily wellness information and
+            access to the app's main features.
+          </li>
+          <li>
+            <strong>Fitness:</strong>
+            A space for workout-related content and activity.
+          </li>
+          <li>
+            <strong>Food:</strong>
+            A section for meal ideas and nutrition-related information.
+          </li>
+          <li>
+            <strong>Me:</strong>
+            A personal area for profile information and user-related
+            content.
+          </li>
+        </ul>
+
+        <figure class="figure-panel">
+          <img
+            src="assets/figures/spartanfit-navigation.svg"
+            alt="SpartanFit navigation diagram showing Home connected to Fitness, Food, and Me or Profile, with a proposed workout rewards feature."
+            loading="lazy"
+          >
+          <figcaption>
+            Figure 1. Main navigation structure and proposed feature areas.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- Feature Planning -->
+      <section class="case-section">
+        <h2>Feature Planning</h2>
+
+        <h3>Fitness and Workout Experience</h3>
+        <p>
+          The Fitness area was planned as a place where users could
+          explore workout-related content and keep track of their
+          activities. The goal was to make fitness one of the main
+          parts of the application rather than a separate experience.
+        </p>
+
+        <h3>Food and Nutrition</h3>
+        <p>
+          The Food area was designed to complement the fitness features.
+          It explores how meal and nutrition information could be
+          included alongside workout activities, helping users consider
+          both exercise and food as parts of their wellness routine.
+        </p>
+
+        <h3>Profile and Personal Information</h3>
+        <p>
+          The Me section provides a dedicated area for personal
+          information. Keeping profile-related content separate from
+          the main fitness and food sections helps give the navigation
+          a clearer structure.
+        </p>
+
+        <h3>Rewards and Motivation</h3>
+        <p>
+          I also explored a points-based reward idea to make the
+          experience more engaging. One example was awarding 50 points
+          after completing a workout. This was intended as a simple
+          way to recognize activity and encourage users to return.
+        </p>
+
+        <div class="callout">
+          <strong>Example reward:</strong>
+          Complete a workout and earn 50 points. This is a proposed
+          concept interaction, not a connected rewards service.
+        </div>
+      </section>
+
+      <!-- User Flow -->
+      <section class="case-section">
+        <h2>Connecting the Wellness Experience</h2>
+
+        <p>
+          An important part of the concept was exploring how the
+          different features could support one another. For example,
+          a user could start with a workout, explore food-related
+          information, and then review personal progress or rewards.
+        </p>
+
+        <p>
+          This approach helped me think about the application as a
+          connected experience rather than a collection of unrelated
+          screens.
+        </p>
+      </section>
+
+      <!-- Design Decisions -->
+      <section class="case-section">
+        <h2>Design Decisions</h2>
+
+        <p>
+          With several features included in one application, navigation
+          became an important design consideration. I used four main
+          areas to give the concept a clear structure and help users
+          understand where different types of information belong.
+        </p>
+
+        <p>
+          I also considered how the rewards idea could support the
+          overall experience without becoming more important than
+          the actual fitness and food features.
+        </p>
+
+        <p>
+          One challenge was balancing the number of features with
+          simplicity. Adding more options can make an app more useful,
+          but it can also make the interface harder to understand.
+          Keeping the main navigation organized helped address this
+          challenge.
+        </p>
+      </section>
+
+      <!-- Reflection -->
+      <section class="case-section">
+        <h2>What I Learned</h2>
+
+        <p>
+          This project gave me practice organizing a mobile application
+          with several related features. I learned that information
+          architecture is important because users need to understand
+          where to find information before they can use the features
+          effectively.
+        </p>
+
+        <p>
+          I also learned to think about how different parts of an
+          application connect. Fitness, food, personal information,
+          and rewards each have their own purpose, but the overall
+          experience should still feel consistent.
+        </p>
+
+        <p>
+          If I continued developing SpartanFit, I would test the
+          navigation with users and gather feedback about whether
+          the feature categories are clear and easy to use.
+        </p>
+      </section>
+
+      <!-- Prototype -->
+      <section class="case-section">
+        <h2>Final Prototype</h2>
+
+        <p>
+          The Figma prototype presents the SpartanFit mobile app concept
+          and explores navigation between its wellness features.
+          It demonstrates the proposed interface and user experience,
+          rather than a fully functioning fitness or nutrition service.
+        </p>
+
+        <p>
+          <a class="button button-primary"
+            href="https://chop-baton-14939087.figma.site/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Open SpartanFit Prototype ↗
+          </a>
+        </p>
+
+        <div class="callout">
+          <strong>Prototype limitation:</strong>
+          Workout tracking, nutrition information, and reward points
+          are proposed concept features. The prototype is not connected
+          to live fitness tracking, dining, nutrition, or rewards services.
+        </div>
+
+        <p class="small-note">
+          Add original screenshots from your Figma prototype to show
+          the Home, Fitness, Food, and Me screens directly on this page.
+        </p>
+      </section>
+
+      <!-- Project Navigation -->
+      <nav class="page-nav" aria-label="Project navigation">
+        <a href="index.html#projects">← All projects</a>
+        <a href="index.html#contact">Contact →</a>
+      </nav>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p>© <span id="current-year">2026</span> Zilong Zhuang</p>
+      <p>Built with HTML, CSS, and JavaScript.</p>
+    </div>
+    <a href="#main-content">Back to top ↑</a>
+  </footer>
+</body>
+</html>
