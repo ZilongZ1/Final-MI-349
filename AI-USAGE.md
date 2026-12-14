@@ -1,18 +1,23 @@
 AI Use Disclosure
 
-I used AI tools to help me with this portfolio. I mainly used them for brainstorming ideas, improving my writing, checking my code, and making changes to the website. I also used Claude for some CSS suggestions during the original responsive portfolio lab. ChatGPT helped me organize the content and make changes to my HTML, CSS, JavaScript, and README.
+I used AI tools during the development of this portfolio. I used Claude to get suggestions for some CSS changes, including the responsive project grid and layout. I also used ChatGPT to help organize some of the portfolio content, review code, and make suggestions for HTML, CSS, and JavaScript.
 
-I reviewed the suggestions and made changes based on my project. I understand that I still need to check the code and make sure everything works correctly. I also want to make sure that the information in my portfolio accurately represents my own work.
+I reviewed the suggestions and decided which changes to use. I tested the website and made edits to fit the projects and the way I wanted the site to look. The project descriptions and examples are based on my own coursework and experience.
 
-Things I Still Need to Check
+AI tools were used as support, not as a replacement for my own project work. I am responsible for the final content and code in this portfolio.
 
-- Make sure the descriptions of my work on the Smart Modular Chair and SpartanFit projects are accurate.
-- Review the responsibilities I listed for my RHS DSS Service Desk experience.
-- Add screenshots from my own projects.
-- Check that the Figma links for Smart Modular Chair and SpartanFit still work.
-- Make sure the ANDES FITNESS website and GitHub links are working.
-- Add sources for any outside images, fonts, icons, or other materials I use.
+Areas Where I Used AI
 
-Additional Note
+- Brainstorming and organizing portfolio content.
+- Reviewing wording for clarity.
+- Getting suggestions for responsive CSS and page layout.
+- Reviewing HTML, CSS, and JavaScript for possible improvements.
+- Troubleshooting and checking accessibility-related code.
 
-The Service Desk experience page is based on the work notes I provided. Since some of those notes include internal work information, I kept the portfolio description general and did not include private information, passwords, internal links, or detailed company procedures. I will review the page to make sure it accurately describes the work I actually did.
+Review
+
+Before submitting, I reviewed the project descriptions, links, images, and website features to make sure they represent my work. I also tested the site on desktop and mobile and checked the accessibility and validation results.
+
+Privacy
+
+The Service Desk experience page describes my work in general terms. I did not include private information, passwords, internal links, or detailed internal procedures.
