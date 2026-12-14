@@ -1,8 +1,8 @@
-# Accessibility and Validation Notes
+Accessibility and Validation Notes
 
 This document describes the accessibility, responsive design, and validation work included in this portfolio. It also records Lighthouse results from different stages of development. These results reflect the tested versions and do not guarantee that every accessibility issue has been resolved.
 
-## Implemented
+Implemented
 
 - Semantic `header`, `nav`, `main`, `section`, `article`, `figure`, and `footer` elements.
 - Skip link to the main content.
@@ -14,7 +14,7 @@ This document describes the accessibility, responsive design, and validation wor
 - Reduced-motion preference support.
 - Responsive image delivery improvements to reduce image file size and improve loading performance.
 
-## Historical Audit (Original Lab Version)
+ Historical Audit (Original Lab Version)
 
 The original lab audit dated November 5, 2026 reported:
 
@@ -27,7 +27,7 @@ The original lab audit dated November 5, 2026 reported:
 
 These scores belong to the earlier lab version, not the updated portfolio. The original `Mobile.png` and `Desktop.png` files are retained as historical evidence only.
 
-## Latest Lighthouse Results (December 12, 2026)
+Latest Lighthouse Results (December 12, 2026)
 
 The updated portfolio was tested using Lighthouse 13.7.0 on both mobile and desktop.
 
