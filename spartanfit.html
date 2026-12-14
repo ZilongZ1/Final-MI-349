@@ -53,13 +53,14 @@
 
         <p class="eyebrow">App Concept · Figma</p>
 
-        <h1>SpartanFit Wellness App</h1>
+        <h1>SpartanFit AI: Fitness and Wellness App</h1>
 
         <p class="page-lede">
-          SpartanFit is a mobile wellness app concept designed to bring
-          fitness, food, personal progress, and rewards into one place.
-          The prototype explores how students could move between these
-          features through a shared mobile experience.
+          SpartanFit AI is a fitness and wellness app concept designed
+          for Michigan State University students. It explores how AI could
+          help students choose workouts, track progress, and find food that
+          supports their fitness goals, while bringing MSU dining and
+          wellness resources into one mobile experience.
         </p>
 
         <div class="meta-row">
@@ -83,14 +84,17 @@
         <p>
           SpartanFit explores a more connected approach by bringing
           these everyday wellness activities into one mobile application.
-          The concept combines fitness features, food and nutrition
-          information, a personal profile, and a rewards system.
+          The concept combines workout recommendations, fitness progress,
+          food and nutrition information, MSU dining options, nearby
+          restaurants, wellness events, and rewards. The main idea is to
+          connect exercise and food planning instead of treating them as
+          separate activities.
         </p>
 
         <div class="callout">
           <strong>Project focus:</strong>
-          Organizing multiple wellness features into a mobile interface
-          that is easy to navigate and understand.
+          Exploring how an AI-supported app could connect workout choices,
+          nutrition, and campus wellness resources for MSU students.
         </div>
       </section>
 
@@ -108,17 +112,18 @@
 
         <ul>
           <li>
-            <strong>Centralized experience:</strong>
-            Bring fitness, food, and personal information together.
+            <strong>Personalized support:</strong>
+            Explore workout and food suggestions based on a student's
+            fitness level, goals, and activity.
           </li>
           <li>
             <strong>Clear navigation:</strong>
-            Make the main areas easy to find and move between.
+            Make the Home, Fitness, Food, and Me areas easy to find.
           </li>
           <li>
-            <strong>User motivation:</strong>
-            Explore how progress and rewards could encourage users
-            to stay engaged with their wellness routines.
+            <strong>Connected wellness:</strong>
+            Link workouts, meal planning, progress, and MSU wellness
+            resources in one experience.
           </li>
         </ul>
       </section>
@@ -164,6 +169,18 @@
             Figure 1. Main navigation structure and proposed feature areas.
           </figcaption>
         </figure>
+
+        <!-- Image 1: Overall App Screens -->
+        <figure class="figure-panel">
+          <img
+            src="spartanfit-overview.jpg"
+            alt="Overview of the SpartanFit AI mobile app showing its main screens."
+            loading="lazy"
+          >
+          <figcaption>
+            Figure 2. Overview of the SpartanFit AI mobile app design.
+          </figcaption>
+        </figure>
       </section>
 
       <!-- Feature Planning -->
@@ -186,6 +203,18 @@
           both exercise and food as parts of their wellness routine.
         </p>
 
+        <!-- Image 2: Fitness and Food Features -->
+        <figure class="figure-panel">
+          <img
+            src="="spartanfit-fitness-food.jpg"
+            alt="SpartanFit fitness and food screens showing workout and nutrition features."
+            loading="lazy"
+          >
+          <figcaption>
+            Figure 3. Fitness and food features designed for the SpartanFit concept.
+          </figcaption>
+        </figure>
+
         <h3>Profile and Personal Information</h3>
         <p>
           The Me section provides a dedicated area for personal
@@ -207,6 +236,82 @@
           Complete a workout and earn 50 points. This is a proposed
           concept interaction, not a connected rewards service.
         </div>
+      </section>
+
+      <!-- AI Concept -->
+      <section class="case-section">
+        <h2>Main AI Concept: Connecting Workouts and Food</h2>
+
+        <p>
+          The main idea behind SpartanFit AI is to connect a student's
+          workout with a relevant food recommendation. A student could
+          choose a fitness goal such as muscle gain, fat loss, strength,
+          running, volleyball, or general fitness. The app concept would
+          use that goal, the student's fitness level, and the completed
+          workout as context for suggesting a meal.
+        </p>
+
+        <ol>
+          <li>The student completes or reviews a workout.</li>
+          <li>The app uses the workout and selected goal as recommendation context.</li>
+          <li>An AI feature suggests a meal that may fit the student's goal.</li>
+          <li>The student explores MSU dining options or nearby restaurants.</li>
+          <li>The student reviews available nutrition information.</li>
+          <li>The student adds a selected meal to the daily food plan.</li>
+        </ol>
+
+        <div class="callout">
+          <strong>Concept limitation:</strong>
+          AI recommendations, restaurant information, and nutrition data
+          are proposed features. The prototype does not connect to a live
+          AI model, MSU dining database, or restaurant service.
+        </div>
+      </section>
+
+      <!-- Existing App Review -->
+      <section class="case-section">
+        <h2>Review of Existing Fitness Apps</h2>
+
+        <h3>Lifta</h3>
+        <p><strong>Strength:</strong> Lifta focuses on strength workout tracking, including exercises, sets, and reps.</p>
+        <p><strong>Possible improvement:</strong> Personalized workout recommendations could be easier to find for users who are unsure what to do next.</p>
+
+        <h3>Nike Run Club</h3>
+        <p><strong>Strength:</strong> I have used Nike Run Club to track my runs, and I like that it makes it easy to see how long and how far I ran.</p>
+        <p><strong>Possible improvement:</strong> It is mainly focused on running, so it does not cover other activities I wanted to include, such as strength training and volleyball.</p>
+
+        <h3>Nike Training Club</h3>
+        <p><strong>Strength:</strong> The app offers different types of workouts and gives users ideas for training.</p>
+        <p><strong>Possible improvement:</strong> With many choices available, an AI feature that suggests one or two workouts based on a user's goal could make choosing easier.</p>
+
+        <p>
+          Reviewing these apps showed me different ways a fitness app can
+          track activities and help users choose workouts. Nike Run Club
+          gave me the idea of keeping activity tracking simple, while Lifta
+          and Nike Training Club gave me ideas for workout tracking and
+          recommendations. For SpartanFit AI, I wanted to bring these ideas
+          together and connect workouts with nutrition and MSU resources.
+        </p>
+      </section>
+
+      <!-- Task Analysis -->
+      <section class="case-section">
+        <h2>Task Analysis: Find a Meal After a Workout</h2>
+
+        <p>
+          <strong>User goal:</strong>
+          Find an AI-recommended meal based on today's workout and add it to the daily food plan.
+        </p>
+
+        <ol>
+          <li>Open SpartanFit AI.</li>
+          <li>View today's workout on the Home dashboard.</li>
+          <li>Select AI Food Recommendation.</li>
+          <li>Review the suggested meal.</li>
+          <li>Choose an MSU dining option or a nearby restaurant.</li>
+          <li>View the meal's nutrition information.</li>
+          <li>Add the meal to the daily food plan.</li>
+        </ol>
       </section>
 
       <!-- User Flow -->
@@ -290,6 +395,18 @@
           rather than a fully functioning fitness or nutrition service.
         </p>
 
+        <!-- Image 3: Final Figma Prototype -->
+        <figure class="figure-panel">
+          <img
+            src="spartanfit-final-prototype.jpg"
+            alt="Final SpartanFit AI Figma prototype showing the mobile app screens."
+            loading="lazy"
+          >
+          <figcaption>
+            Figure 4. Final SpartanFit AI prototype created in Figma.
+          </figcaption>
+        </figure>
+
         <p>
           <a class="button button-primary"
             href="https://chop-baton-14939087.figma.site/"
@@ -306,9 +423,11 @@
           to live fitness tracking, dining, nutrition, or rewards services.
         </div>
 
-        <p class="small-note">
-          Add original screenshots from your Figma prototype to show
-          the Home, Fitness, Food, and Me screens directly on this page.
+        <p>
+          The prototype was developed to show the main app areas and how
+          a student could move between them. The design work focused on
+          the overall structure and key interactions rather than building
+          a fully connected fitness or nutrition service.
         </p>
       </section>
 
